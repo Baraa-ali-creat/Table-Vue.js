@@ -1,0 +1,44 @@
+table {
+  width: 50%;
+  text-align: center;
+  font-family: monospace;
+  font-size: 20px;
+  margin: 0 auto;
+  margin-top: 200px;
+}
+
+td {
+  padding: 5px;
+  border-radius: 20px;
+}
+
+tbody tr:hover {
+  background-color: rgb(165, 158, 158);
+  cursor: pointer;
+}
+
+tbody tr:nth-child(even) {
+  background-color: rgb(227, 215, 215);
+}
+
+select {
+  margin-left: 780px;
+  margin-top: 90px;
+  padding: 10px 20px;
+  border: none;
+  background-color: rgb(152, 223, 223);
+  color: #fff;
+  font-size: 18px;
+  font-weight: bold;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+select:focus {
+  border: none;
+}
+
+select:hover {
+  background-color: rgb(128, 214, 214);
+}

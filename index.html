@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="css/main.css" />
+    <title>JS Page</title>
+  </head>
+  <body>
+    <div id="App">
+      <table border="1">
+        <thead>
+          <tr>
+            <th>Name</th>
+            <th>Email</th>
+            <th>City</th>
+            <th>Salary</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr v-for="user in filterUsers" :key="user.id">
+            <td>{{user.name}}</td>
+            <td>{{user.email}}</td>
+            <td>{{user.city}}</td>
+            <td>{{user.salary}}</td>
+          </tr>
+        </tbody>
+      </table>
+      <select v-model="val">
+        <option value="All">All</option>
+        <option value="Cairo">Cairo</option>
+        <option value="Giza">Giza</option>
+        <option value="Tanta">Tanta</option>
+      </select>
+    </div>
+    <script src="vue.global.js"></script>
+    <script src="JS/main.js"></script>
+  </body>
+</html>
